@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="44" y1="18" x2="919" y2="470" gradientUnits="userSpaceOnUse"><stop stop-color="#10162B"/><stop offset="1" stop-color="#172544"/></linearGradient>
+    <linearGradient id="glow" x1="130" y1="80" x2="830" y2="405" gradientUnits="userSpaceOnUse"><stop stop-color="#8B7CFF"/><stop offset=".53" stop-color="#34D6C6"/><stop offset="1" stop-color="#F7B84B"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#050914" flood-opacity=".4"/></filter>
+  </defs>
+  <rect x="1" y="1" width="958" height="478" rx="28" fill="url(#bg)" stroke="#34476C" stroke-width="2"/>
+  <circle cx="841" cy="104" r="94" fill="#755BFF" fill-opacity=".1"/><circle cx="112" cy="405" r="110" fill="#2ED7C5" fill-opacity=".08"/>
+  <text x="54" y="62" fill="#AEBCE0" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="3">APPLIED AI • LOCAL FIRST • FINTECH DEMO</text>
+  <text x="54" y="112" fill="#F7F8FF" font-family="Inter,Arial,sans-serif" font-size="34" font-weight="750">AIEngineeringLab</text>
+  <text x="56" y="143" fill="#B8C5E4" font-family="Inter,Arial,sans-serif" font-size="16">Practical LLM workflows with retrieval, evaluation and privacy boundaries</text>
+  <path d="M241 285H348M469 285H574M697 285H791" stroke="url(#glow)" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 9"/>
+  <g filter="url(#shadow)">
+    <rect x="51" y="190" width="190" height="180" rx="20" fill="#192442" stroke="#46567B"/>
+    <rect x="269" y="190" width="200" height="180" rx="20" fill="#192442" stroke="#46567B"/>
+    <rect x="497" y="190" width="200" height="180" rx="20" fill="#192442" stroke="#46567B"/>
+    <rect x="725" y="190" width="184" height="180" rx="20" fill="#192442" stroke="#46567B"/>
+  </g>
+  <g stroke="#A89BFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M103 232h68M103 250h49M103 268h58"/><path d="M319 234h93M319 254h78M319 274h88"/><path d="M545 234h94M545 254h77M545 274h84"/>
+  </g>
+  <g fill="none" stroke="#44D7C5" stroke-width="3"><circle cx="817" cy="251" r="34"/><path d="M801 251l11 11 23-26"/></g>
+  <text x="72" y="319" fill="#F1F4FF" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">POLICY DOCS</text>
+  <text x="72" y="344" fill="#AAB9DC" font-family="Inter,Arial,sans-serif" font-size="13">Synthetic knowledge base</text>
+  <text x="289" y="319" fill="#F1F4FF" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">RAG RETRIEVAL</text>
+  <text x="289" y="344" fill="#AAB9DC" font-family="Inter,Arial,sans-serif" font-size="13">BM25 + cited context</text>
+  <text x="518" y="319" fill="#F1F4FF" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">LOCAL LLM</text>
+  <text x="518" y="344" fill="#AAB9DC" font-family="Inter,Arial,sans-serif" font-size="13">Qwen through Ollama</text>
+  <text x="751" y="319" fill="#F1F4FF" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">EVALUATION</text>
+  <text x="751" y="344" fill="#AAB9DC" font-family="Inter,Arial,sans-serif" font-size="13">Bounded, read-only demo</text>
+  <rect x="54" y="407" width="166" height="32" rx="16" fill="#252C4C"/><text x="76" y="428" fill="#C9C1FF" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700">PROMPT TESTS</text>
+  <rect x="232" y="407" width="144" height="32" rx="16" fill="#1D3B4C"/><text x="255" y="428" fill="#85E7DA" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700">PRIVACY</text>
+  <rect x="388" y="407" width="148" height="32" rx="16" fill="#3B3440"/><text x="410" y="428" fill="#FFD586" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700">SYNTHETIC DATA</text>
+</svg>
