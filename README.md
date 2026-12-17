@@ -27,111 +27,93 @@ Based in Dubai, UAE · Building Mobile and cross-platform apps at **Synechron**
 
 [Explore the AI and LLM projects](https://github.com/premsinghsodha7/AIEngineeringLab) · [Browse all repositories](https://github.com/premsinghsodha7?tab=repositories)
 
-### Mobile & multiplatform
+### 📱 Mobile & multiplatform
 
 [![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/) [![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/) [![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/compose) [![Kotlin Multiplatform](https://img.shields.io/badge/Kotlin%20Multiplatform-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/multiplatform/) [![iOS](https://img.shields.io/badge/iOS-111111?style=for-the-badge&logo=apple&logoColor=white)](https://developer.apple.com/ios/) [![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev/)
 
-### Applied AI, LLM & developer tools
+### 🤖 Applied AI, LLM & developer tools
 
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/) [![Ollama](https://img.shields.io/badge/Ollama-181818?style=for-the-badge&logo=ollama&logoColor=white)](https://ollama.com/) [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/) ![LLM applications](https://img.shields.io/badge/LLM%20Applications-6B5CE7?style=for-the-badge) ![RAG](https://img.shields.io/badge/RAG-11A5A5?style=for-the-badge) ![Evaluation & privacy](https://img.shields.io/badge/Evaluation%20%26%20Privacy-344563?style=for-the-badge)
 
-[Social profile](https://premsinghsodha7.github.io/) · [Android & Kotlin portfolio](https://premsinghsodha7.github.io/portfolio.html)
+---
 
-[LinkedIn](https://www.linkedin.com/in/premsinghsodha7/) · [Medium](https://premsinghsodha7.medium.com/) · [DEV](https://dev.to/prem_singh_1997) · [Hashnode](https://hashnode.com/@prem1997)
+## 👋 About
 
-I lead mobile product engineering across Android, iOS, Flutter, and Kotlin Multiplatform. I also build applied AI and LLM projects, with a focus on practical model integration, retrieval, evaluation, and responsible product boundaries.
+I lead mobile product engineering across Android, iOS, Flutter, and Kotlin Multiplatform, and build applied AI/LLM projects focused on practical integration, retrieval, evaluation, and responsible product boundaries. Based in Dubai, UAE, I care about clear architecture, reusable interfaces, testable rules, and dependable delivery.
 
-My work combines clear architecture, reusable UI, testable application rules, and documented delivery. Finance projects use fictional data and are clearly scoped as portfolio demonstrations.
+**Explore:** [🌐 Social profile](https://premsinghsodha7.github.io/) · [📱 Mobile portfolio](https://premsinghsodha7.github.io/portfolio.html) · [💼 LinkedIn](https://www.linkedin.com/in/premsinghsodha7/) · [✍️ Medium](https://premsinghsodha7.medium.com/) · [DEV](https://dev.to/prem_singh_1997) · [Hashnode](https://hashnode.com/@prem1997)
 
-## Applied AI & LLM engineering
+## 🧭 Engineering approach
 
-Project work explores local LLM integration, retrieval-augmented generation, prompt evaluation, model readiness, privacy-aware workflows, and supervised agent design.
+| Mobile product engineering | Applied AI & LLM engineering |
+| --- | --- |
+| Architecture with clear domain, data, ViewModel, and UI boundaries. | Local model integration, retrieval-augmented generation, and cited context. |
+| Reusable Compose components and multiplatform interfaces. | Prompt and retrieval evaluation, endpoint readiness, and privacy-aware workflows. |
+| Reactive state, appropriate local persistence, and testable application rules. | Human approval and bounded actions for experimental agent workflows. |
+| Documented delivery with focused tests and automated build workflows. | Fintech examples use fictional data and remain clearly scoped as demos. |
 
-### [AgentPilot](https://github.com/premsinghsodha7/AgentPilot)
+## 🧠 Applied AI & LLM projects
 
-An experimental supervised browser agent that uses a local vision model to propose actions, requests human approval at each step, and records a metadata-only audit trail. It is an early prototype; model-driven browser execution has not yet been verified.
+The projects explore local LLM integration, retrieval, evaluation, model readiness, privacy-aware workflows, and supervised agent design.
 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/premsinghsodha7/AIEngineeringLab">AIEngineeringLab</a></h3>
+      <p>Local-first LLM tools for prompt evaluation, RAG retrieval metrics, endpoint readiness, and prompt privacy. Includes LedgerCopilot, a synthetic fintech support agent using Qwen through Ollama with cited policy retrieval and read-only tools.</p>
+      <p><strong>Stack:</strong> Python · Ollama · Qwen3.5 · BM25 · evaluation</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/premsinghsodha7/AgentPilot">AgentPilot</a></h3>
+      <p>An experimental supervised browser agent that uses a local vision model to propose actions, asks for human approval at each step, and records a metadata-only audit trail.</p>
+      <p><strong>Stage:</strong> Early prototype. Model-driven browser execution has not yet been verified.</p>
+    </td>
+  </tr>
+</table>
 
-### [AIEngineeringLab](https://github.com/premsinghsodha7/AIEngineeringLab)
+## ✨ Android projects
 
-A public collection of local-first LLM tools for prompt evaluation, RAG retrieval metrics, model endpoint readiness, and prompt privacy, plus LedgerCopilot: a synthetic fintech support agent integrating Qwen through Ollama with cited policy retrieval, read-only tools, bounded execution, and evaluation scenarios.
+### [FintechFlow](https://github.com/premsinghsodha7/FintechFlow) · Android architecture and finance interactions
 
-**Stack:** Python · Ollama · Qwen3.5 · BM25 retrieval · LLM evaluation · privacy-aware agent design
-
-## Mobile engineering focus
-
-- **Application architecture:** explicit boundaries between domain rules, data implementations, ViewModels, and Compose UI.
-- **Reusable components:** shared presentation APIs packaged separately from their consuming application.
-- **State management:** reactive data flows and read-only state exposed to the UI.
-- **Data handling:** local persistence where required, with clear limits for in-memory demonstrations.
-- **Delivery discipline:** documented setup, focused unit tests, and automated build workflows.
-- **Multiplatform development:** shared Compose UI and app behavior with platform-specific entry points.
-
-## Featured projects
-
-### [FintechFlow](https://github.com/premsinghsodha7/FintechFlow)
-
-**Android architecture and finance interactions**
-
-A fictional banking application demonstrating an account dashboard, transaction filters, validated transfers, spending insights, and card controls.
-
-**Engineering highlights**
+A fictional banking app demonstrating an account dashboard, transaction filters, validated transfers, spending insights, and card controls.
 
 - Separates domain models and the repository contract from the in-memory data implementation and Compose screens.
-- Uses a ViewModel to expose read-only dashboard state backed by StateFlow.
+- Exposes read-only dashboard state through a ViewModel backed by StateFlow.
 - Parses transfer input into integer minor currency units using decimal arithmetic.
-- Validates missing recipients, invalid amounts, and insufficient funds before updating demo account state.
-- Includes repository tests covering successful transfers and rejected operations.
-- Configures GitHub Actions to run unit tests and assemble the debug APK.
+- Validates missing recipients, invalid amounts, and insufficient funds before changing demo state.
+- Includes repository tests for successful transfers and rejected operations; GitHub Actions runs unit tests and assembles the debug APK.
 
-**Stack:** Kotlin · Jetpack Compose · Material 3 · ViewModel · StateFlow · JUnit
+**Stack:** Kotlin · Jetpack Compose · Material 3 · ViewModel · StateFlow · JUnit  
+**Demo boundary:** Fictional in-memory data only; no backend, authentication, bank connection, or payment processing.  
+[Architecture & setup](https://github.com/premsinghsodha7/FintechFlow#readme) · [App preview](https://raw.githubusercontent.com/premsinghsodha7/FintechFlow/main/screenshots/app-preview.jpg)
 
-**Scope:** Local, fictional data held in memory. No backend, authentication, bank connection, or payment processing.
+### [ComposeKit](https://github.com/premsinghsodha7/ComposeKit) · Reusable finance UI
 
-[Architecture and setup](https://github.com/premsinghsodha7/FintechFlow#readme) · [App preview](https://raw.githubusercontent.com/premsinghsodha7/FintechFlow/main/screenshots/app-preview.jpg)
+A Jetpack Compose component library with a separate runnable demo app, showing how finance presentation components can be packaged for reuse.
 
-### [ComposeKit](https://github.com/premsinghsodha7/ComposeKit)
-
-**Reusable finance UI and library boundaries**
-
-A Jetpack Compose component library with a separate runnable demo application. The project demonstrates how finance presentation components can be packaged for integration into another Android app.
-
-**Engineering highlights**
-
-- Separates the reusable `composekit` library from the consuming `demo` module.
-- Provides balance cards, amount fields, transaction rows, account rows, budget summaries, and payment card previews.
-- Includes transfer status and fee breakdown components.
-- Supports enabled and loading action states, amount validation feedback, and selectable theme palettes.
+- Keeps the reusable `composekit` library separate from its consuming `demo` module.
+- Includes balance cards, amount fields, transaction rows, budget summaries, payment card previews, transfer status, and fee breakdowns.
+- Supports loading and enabled states, amount validation feedback, and selectable themes.
 - Keeps payment execution and financial data storage outside the presentation library.
-- Includes amount-input policy tests.
-- Configures GitHub Actions to run unit tests and assemble the demo APK.
+- Includes amount-input policy tests; GitHub Actions runs unit tests and assembles the demo APK.
 
-**Stack:** Kotlin · Jetpack Compose · Material 3 · Android Library · Gradle · JUnit
+**Stack:** Kotlin · Jetpack Compose · Material 3 · Android Library · Gradle · JUnit  
+**Demo boundary:** Fictional sample values; components do not process payments or connect to a backend.  
+[Component catalog & integration](https://github.com/premsinghsodha7/ComposeKit#readme) · [App preview](https://raw.githubusercontent.com/premsinghsodha7/ComposeKit/main/screenshots/app-preview.jpg)
 
-**Scope:** A portfolio UI library with fictional sample values. Components do not process payments or connect to a backend.
+### [PantryPal](https://github.com/premsinghsodha7/PantryPal) · Local persistence and reactive state
 
-[Component catalog and integration](https://github.com/premsinghsodha7/ComposeKit#readme) · [App preview](https://raw.githubusercontent.com/premsinghsodha7/ComposeKit/main/screenshots/app-preview.jpg)
+An offline pantry companion for expiry tracking, search, category filters, shopping lists, and meal planning.
 
-### [PantryPal](https://github.com/premsinghsodha7/PantryPal)
+- Persists entries with Room and observes updates through Flow and ViewModel StateFlow.
+- Uses coroutines for database writes and separates expiry summaries into domain functions.
+- Includes tests for expiry windows and date labels; GitHub Actions runs unit tests and assembles the debug APK.
 
-**Local persistence and reactive Android state**
+**Stack:** Kotlin · Jetpack Compose · Room · Coroutines · Flow · StateFlow · ViewModel  
+**Data boundary:** Entries stay on-device; there is no account or cloud service.  
+[Implementation & setup](https://github.com/premsinghsodha7/PantryPal#readme) · [App preview](https://raw.githubusercontent.com/premsinghsodha7/PantryPal/main/screenshots/app-preview.jpg)
 
-An offline pantry companion with expiry tracking, item search, category filters, shopping lists, and meal planning.
-
-**Engineering highlights**
-
-- Persists pantry entries through Room entities and a DAO.
-- Observes database changes through Flow and exposes entries as ViewModel StateFlow.
-- Uses coroutines for database writes.
-- Separates expiry summaries and display rules into domain functions.
-- Includes unit tests for expiry windows and date labels.
-- Configures GitHub Actions to run unit tests and assemble the debug APK.
-
-**Stack:** Kotlin · Jetpack Compose · Room · Coroutines · Flow · StateFlow · ViewModel
-
-**Scope:** Pantry entries are stored locally on the device, without an account or cloud service.
-
-[Implementation and setup](https://github.com/premsinghsodha7/PantryPal#readme) · [App preview](https://raw.githubusercontent.com/premsinghsodha7/PantryPal/main/screenshots/app-preview.jpg)
+---
 
 ## Kotlin Multiplatform projects
 
