@@ -6,6 +6,27 @@ Based in Dubai, UAE · Building Mobile and cross-platform apps at **Synechron**
 
 <img src="https://raw.githubusercontent.com/premsinghsodha7/premsinghsodha7/main/assets/mobile-ai-profile.svg" alt="Prem Singh: Lead Mobile Engineer and Applied AI/LLM Engineer, working across Android, iOS, Flutter, Kotlin Multiplatform, RAG and LLM tooling" width="100%" />
 
+## Selected projects
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/premsinghsodha7/AIEngineeringLab"><img src="https://raw.githubusercontent.com/premsinghsodha7/premsinghsodha7/main/assets/ai-project-card.svg" alt="AIEngineeringLab: local LLM, cited RAG retrieval, Qwen via Ollama, evaluation, privacy, and synthetic data" width="100%" /></a>
+      <p><a href="https://github.com/premsinghsodha7/AIEngineeringLab"><strong>AIEngineeringLab</strong></a><br/>Local LLM · RAG · Evaluation</p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/premsinghsodha7/FintechFlow"><img src="https://raw.githubusercontent.com/premsinghsodha7/FintechFlow/main/screenshots/app-preview.jpg" alt="FintechFlow Android banking demo preview" width="100%" /></a>
+      <p><a href="https://github.com/premsinghsodha7/FintechFlow"><strong>FintechFlow</strong></a><br/>Android · Compose · Fintech</p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/premsinghsodha7/FintechFlowKMP"><img src="https://raw.githubusercontent.com/premsinghsodha7/FintechFlowKMP/main/screenshots/app-preview.png" alt="FintechFlow KMP app preview" width="100%" /></a>
+      <p><a href="https://github.com/premsinghsodha7/FintechFlowKMP"><strong>FintechFlow KMP</strong></a><br/>Android · iOS · Compose Multiplatform</p>
+    </td>
+  </tr>
+</table>
+
+[Explore the AI and LLM projects](https://github.com/premsinghsodha7/AIEngineeringLab) · [Browse all repositories](https://github.com/premsinghsodha7?tab=repositories)
+
 ### Mobile & multiplatform
 
 [![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/) [![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/) [![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/compose) [![Kotlin Multiplatform](https://img.shields.io/badge/Kotlin%20Multiplatform-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/multiplatform/) [![iOS](https://img.shields.io/badge/iOS-111111?style=for-the-badge&logo=apple&logoColor=white)](https://developer.apple.com/ios/) [![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev/)
