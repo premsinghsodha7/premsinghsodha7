@@ -23,6 +23,14 @@ Finance interfaces are a recurring theme in my work here, including account dash
 - **Delivery discipline:** documented setup, focused unit tests, and automated build workflows.
 - **Multiplatform development:** shared Compose UI and app behavior with platform-specific entry points.
 
+## Applied AI engineering
+
+### [AIEngineeringLab](https://github.com/premsinghsodha7/AIEngineeringLab)
+
+A public collection of local-first LLM tools for prompt evaluation, RAG retrieval metrics, model endpoint readiness, and prompt privacy, plus LedgerCopilot: a synthetic fintech support agent integrating Qwen through Ollama with cited policy retrieval, read-only tools, bounded execution, and evaluation scenarios.
+
+**Stack:** Python · Ollama · Qwen3.5 · BM25 retrieval · LLM evaluation · privacy-aware agent design
+
 ## Featured projects
 
 ### [FintechFlow](https://github.com/premsinghsodha7/FintechFlow)
