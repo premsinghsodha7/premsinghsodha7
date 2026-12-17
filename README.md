@@ -1,29 +1,30 @@
 # Hi, I'm Prem Singh 👋
 
-**Lead Mobile Engineer · Android & Kotlin · iOS · Flutter · Kotlin Multiplatform**
+**Lead Mobile Engineer · Applied AI & LLM Engineer · Android · iOS · Flutter · Kotlin Multiplatform**
 
 Based in Dubai, UAE · Building Mobile and cross-platform apps at **Synechron**
+
+<img src="https://raw.githubusercontent.com/premsinghsodha7/premsinghsodha7/main/assets/mobile-ai-profile.svg" alt="Prem Singh: Lead Mobile Engineer and Applied AI/LLM Engineer, working across Android, iOS, Flutter, Kotlin Multiplatform, RAG and LLM tooling" width="100%" />
+
+### Mobile & multiplatform
+
+[![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/) [![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/) [![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/compose) [![Kotlin Multiplatform](https://img.shields.io/badge/Kotlin%20Multiplatform-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/multiplatform/) [![iOS](https://img.shields.io/badge/iOS-111111?style=for-the-badge&logo=apple&logoColor=white)](https://developer.apple.com/ios/) [![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev/)
+
+### Applied AI, LLM & developer tools
+
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/) [![Ollama](https://img.shields.io/badge/Ollama-181818?style=for-the-badge&logo=ollama&logoColor=white)](https://ollama.com/) [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/) ![LLM applications](https://img.shields.io/badge/LLM%20Applications-6B5CE7?style=for-the-badge) ![RAG](https://img.shields.io/badge/RAG-11A5A5?style=for-the-badge) ![Evaluation & privacy](https://img.shields.io/badge/Evaluation%20%26%20Privacy-344563?style=for-the-badge)
 
 [Social profile](https://premsinghsodha7.github.io/) · [Android & Kotlin portfolio](https://premsinghsodha7.github.io/portfolio.html)
 
 [LinkedIn](https://www.linkedin.com/in/premsinghsodha7/) · [Medium](https://premsinghsodha7.medium.com/) · [DEV](https://dev.to/prem_singh_1997) · [Hashnode](https://hashnode.com/@prem1997)
 
-I build mobile applications with clear architecture boundaries, reusable interface components, and testable application rules. My core specialization is native Android with Kotlin and Jetpack Compose, complemented by Kotlin Multiplatform and Compose Multiplatform projects.
+I lead mobile product engineering across Android, iOS, Flutter, and Kotlin Multiplatform. I also build applied AI and LLM projects, with a focus on practical model integration, retrieval, evaluation, and responsible product boundaries.
 
-My engineering focus spans application structure, UI state management, component reuse, data persistence, and automated verification. My public portfolio brings these concerns together through runnable applications, a reusable component library, focused unit tests, and documented build workflows.
+My work combines clear architecture, reusable UI, testable application rules, and documented delivery. Finance projects use fictional data and are clearly scoped as portfolio demonstrations.
 
-Finance interfaces are a recurring theme in my work here, including account dashboards, transfer validation, transaction activity, and payment-related UI components.
+## Applied AI & LLM engineering
 
-## Engineering focus
-
-- **Application architecture:** explicit boundaries between domain rules, data implementations, ViewModels, and Compose UI.
-- **Reusable components:** shared presentation APIs packaged separately from their consuming application.
-- **State management:** reactive data flows and read-only state exposed to the UI.
-- **Data handling:** local persistence where required, with clear limits for in-memory demonstrations.
-- **Delivery discipline:** documented setup, focused unit tests, and automated build workflows.
-- **Multiplatform development:** shared Compose UI and app behavior with platform-specific entry points.
-
-## Applied AI engineering
+Project work explores local LLM integration, retrieval-augmented generation, prompt evaluation, model readiness, privacy-aware workflows, and supervised agent design.
 
 ### [AgentPilot](https://github.com/premsinghsodha7/AgentPilot)
 
@@ -35,6 +36,15 @@ An experimental supervised browser agent that uses a local vision model to propo
 A public collection of local-first LLM tools for prompt evaluation, RAG retrieval metrics, model endpoint readiness, and prompt privacy, plus LedgerCopilot: a synthetic fintech support agent integrating Qwen through Ollama with cited policy retrieval, read-only tools, bounded execution, and evaluation scenarios.
 
 **Stack:** Python · Ollama · Qwen3.5 · BM25 retrieval · LLM evaluation · privacy-aware agent design
+
+## Mobile engineering focus
+
+- **Application architecture:** explicit boundaries between domain rules, data implementations, ViewModels, and Compose UI.
+- **Reusable components:** shared presentation APIs packaged separately from their consuming application.
+- **State management:** reactive data flows and read-only state exposed to the UI.
+- **Data handling:** local persistence where required, with clear limits for in-memory demonstrations.
+- **Delivery discipline:** documented setup, focused unit tests, and automated build workflows.
+- **Multiplatform development:** shared Compose UI and app behavior with platform-specific entry points.
 
 ## Featured projects
 
