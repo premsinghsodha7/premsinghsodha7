@@ -76,6 +76,84 @@ Practical explorations in local model integration, retrieval, evaluation, privac
   </tr>
 </table>
 
+## 🌟 More featured projects
+
+### [A11y Lens KMP](https://github.com/premsinghsodha7/A11yLensKMP)
+
+**A shared accessibility review workbench**
+
+A Kotlin Multiplatform Compose demo for exploring text scaling, contrast, touch target sizes, and team review checks.
+
+<p align="center"><img src="https://raw.githubusercontent.com/premsinghsodha7/A11yLensKMP/main/docs/ui-preview.svg" alt="A11y Lens KMP accessibility review and contrast preview" width="560" /></p>
+
+- Includes an interactive sample screen, live contrast ratio calculations, target-size checks, and a tappable review guide.
+- Shares the screen across Android, iOS framework, and desktop targets.
+- Uses a branded Android launcher icon and a vector interface preview.
+- GitHub Actions builds Android, compiles desktop, and links the iOS simulator framework.
+
+**Stack:** Kotlin Multiplatform · Compose Multiplatform · Material 3 · GitHub Actions
+
+**Scope:** A design and learning aid. It does not scan other apps or certify WCAG conformance.
+
+[Project details](https://github.com/premsinghsodha7/A11yLensKMP#readme) · [Interface preview](https://raw.githubusercontent.com/premsinghsodha7/A11yLensKMP/main/docs/ui-preview.svg)
+
+### [Receipt Lens KMP](https://github.com/premsinghsodha7/ReceiptLensKMP)
+
+**Android OCR with a shared receipt-review core**
+
+A Kotlin Multiplatform sample that uses Google ML Kit Text Recognition on Android and shares plain OCR data plus cautious receipt-field suggestions through `commonMain`.
+
+<p align="center"><img src="https://raw.githubusercontent.com/premsinghsodha7/ReceiptLensKMP/main/docs/ui-preview.svg" alt="Receipt Lens KMP editable receipt review and OCR suggestions preview" width="560" /></p>
+
+- Keeps image and ML Kit APIs on Android; presents editable candidates beside the original image.
+- Retains multiple review drafts and saves fields only after explicit confirmation.
+- Uses a bundled Latin-script recognizer, a built-in sample receipt, and a session-only shelf.
+- GitHub Actions successfully assembles Android and links the iOS simulator core framework.
+
+**Stack:** Kotlin · Kotlin Multiplatform · Jetpack Compose · Google ML Kit Text Recognition v2
+
+**Scope:** The iOS OCR adapter and UI are not implemented. Receipt suggestions are not verified financial data, and session data is not persisted.
+
+[Project details](https://github.com/premsinghsodha7/ReceiptLensKMP#readme) · [Interface preview](https://raw.githubusercontent.com/premsinghsodha7/ReceiptLensKMP/main/docs/ui-preview.svg)
+
+### [HabitGarden](https://github.com/premsinghsodha7/HabitGarden)
+
+**On-device storage and testable habit rules**
+
+A native Android habit tracker with daily check-ins, consecutive-day streaks, weekly insights, and selectable themes.
+
+<p align="center"><img src="https://raw.githubusercontent.com/premsinghsodha7/HabitGarden/main/screenshots/app-preview.jpg" alt="HabitGarden Android habit tracker preview" width="560" /></p>
+
+- Stores habit data in private app preferences across app restarts.
+- Separates local storage from habit and progress rules.
+- Includes unit tests for consecutive streak behavior and progress calculations.
+- Configures GitHub Actions to run unit tests and assemble the debug APK.
+
+**Stack:** Kotlin · Jetpack Compose · ViewModel · Local Preferences · JUnit
+
+[Project details](https://github.com/premsinghsodha7/HabitGarden#readme) · [App preview](https://raw.githubusercontent.com/premsinghsodha7/HabitGarden/main/screenshots/app-preview.jpg)
+
+### [Roamly KMP](https://github.com/premsinghsodha7/RoamlyKMP)
+
+**A calmer way to plan a trip**
+
+A Kotlin Multiplatform travel planner with a shared Compose interface for trip highlights, a five-day itinerary, budget tracking, and packing.
+
+<p align="center"><img src="https://raw.githubusercontent.com/premsinghsodha7/RoamlyKMP/main/docs/ui-preview.svg" alt="Roamly KMP travel itinerary, budget and packing interface preview" width="560" /></p>
+
+- Uses shared Compose UI across Android, the iOS framework, and desktop.
+- Includes three visual themes, selectable itinerary days, a sample expense action, and a tappable packing checklist.
+- Provides an Android launcher mark and a vector interface preview in the README.
+- GitHub Actions successfully assembles Android, compiles desktop, and links the iOS simulator framework.
+
+**Stack:** Kotlin Multiplatform · Compose Multiplatform · Material 3 · GitHub Actions
+
+**Scope:** Fictional Lisbon itinerary and sample prices. No travel service, map, account, or payment integration.
+
+[Project details](https://github.com/premsinghsodha7/RoamlyKMP#readme) · [Interface preview](https://raw.githubusercontent.com/premsinghsodha7/RoamlyKMP/main/docs/ui-preview.svg)
+
+---
+
 ## ✨ Android projects
 
 ### [FintechFlow](https://github.com/premsinghsodha7/FintechFlow) · Android architecture and finance interactions
@@ -160,83 +238,6 @@ A multiplatform habit companion with daily check-ins, weekly progress, streak in
 **Scope:** Habit progress lasts for the current app session. Building and launching an iOS application requires Xcode.
 
 [Project details](https://github.com/premsinghsodha7/HabitGardenKMP#readme) · [Android preview](https://raw.githubusercontent.com/premsinghsodha7/HabitGardenKMP/main/screenshots/app-preview.png)
-
-### [Roamly KMP](https://github.com/premsinghsodha7/RoamlyKMP)
-
-**A calmer way to plan a trip**
-
-A Kotlin Multiplatform travel planner with a shared Compose interface for trip highlights, a five-day itinerary, budget tracking, and packing.
-
-<p align="center"><img src="https://raw.githubusercontent.com/premsinghsodha7/RoamlyKMP/main/docs/ui-preview.svg" alt="Roamly KMP travel itinerary, budget and packing interface preview" width="560" /></p>
-
-- Uses shared Compose UI across Android, the iOS framework, and desktop.
-- Includes three visual themes, selectable itinerary days, a sample expense action, and a tappable packing checklist.
-- Provides an Android launcher mark and a vector interface preview in the README.
-- GitHub Actions successfully assembles Android, compiles desktop, and links the iOS simulator framework.
-
-**Stack:** Kotlin Multiplatform · Compose Multiplatform · Material 3 · GitHub Actions
-
-**Scope:** Fictional Lisbon itinerary and sample prices. No travel service, map, account, or payment integration.
-
-[Project details](https://github.com/premsinghsodha7/RoamlyKMP#readme) · [Interface preview](https://raw.githubusercontent.com/premsinghsodha7/RoamlyKMP/main/docs/ui-preview.svg)
-
-### [A11y Lens KMP](https://github.com/premsinghsodha7/A11yLensKMP)
-
-**A shared accessibility review workbench**
-
-A Kotlin Multiplatform Compose demo for exploring text scaling, contrast, touch target sizes, and team review checks.
-
-<p align="center"><img src="https://raw.githubusercontent.com/premsinghsodha7/A11yLensKMP/main/docs/ui-preview.svg" alt="A11y Lens KMP accessibility review and contrast preview" width="560" /></p>
-
-- Includes an interactive sample screen, live contrast ratio calculations, target-size checks, and a tappable review guide.
-- Shares the screen across Android, iOS framework, and desktop targets.
-- Uses a branded Android launcher icon and a vector interface preview.
-- GitHub Actions builds Android, compiles desktop, and links the iOS simulator framework.
-
-**Stack:** Kotlin Multiplatform · Compose Multiplatform · Material 3 · GitHub Actions
-
-**Scope:** A design and learning aid. It does not scan other apps or certify WCAG conformance.
-
-[Project details](https://github.com/premsinghsodha7/A11yLensKMP#readme) · [Interface preview](https://raw.githubusercontent.com/premsinghsodha7/A11yLensKMP/main/docs/ui-preview.svg)
-
-
-### [Receipt Lens KMP](https://github.com/premsinghsodha7/ReceiptLensKMP)
-
-**Android OCR with a shared receipt-review core**
-
-A Kotlin Multiplatform sample that uses Google ML Kit Text Recognition on Android and shares plain OCR data plus cautious receipt-field suggestions through `commonMain`.
-
-<p align="center"><img src="https://raw.githubusercontent.com/premsinghsodha7/ReceiptLensKMP/main/docs/ui-preview.svg" alt="Receipt Lens KMP editable receipt review and OCR suggestions preview" width="560" /></p>
-
-- Keeps image and ML Kit APIs on Android; presents editable candidates beside the original image.
-- Retains multiple review drafts and saves fields only after explicit confirmation.
-- Uses a bundled Latin-script recognizer, a built-in sample receipt, and a session-only shelf.
-- GitHub Actions successfully assembles Android and links the iOS simulator core framework.
-
-**Stack:** Kotlin · Kotlin Multiplatform · Jetpack Compose · Google ML Kit Text Recognition v2
-
-**Scope:** The iOS OCR adapter and UI are not implemented. Receipt suggestions are not verified financial data, and session data is not persisted.
-
-[Project details](https://github.com/premsinghsodha7/ReceiptLensKMP#readme) · [Interface preview](https://raw.githubusercontent.com/premsinghsodha7/ReceiptLensKMP/main/docs/ui-preview.svg)
-
-## More Android work
-
-### [HabitGarden](https://github.com/premsinghsodha7/HabitGarden)
-
-**On-device storage and testable habit rules**
-
-A native Android habit tracker with daily check-ins, consecutive-day streaks, weekly insights, and selectable themes.
-
-<p align="center"><img src="https://raw.githubusercontent.com/premsinghsodha7/HabitGarden/main/screenshots/app-preview.jpg" alt="HabitGarden Android habit tracker preview" width="560" /></p>
-
-- Stores habit data in private app preferences across app restarts.
-- Separates local storage from habit and progress rules.
-- Includes unit tests for consecutive streak behavior and progress calculations.
-- Configures GitHub Actions to run unit tests and assemble the debug APK.
-
-**Stack:** Kotlin · Jetpack Compose · ViewModel · Local Preferences · JUnit
-
-[Project details](https://github.com/premsinghsodha7/HabitGarden#readme) · [App preview](https://raw.githubusercontent.com/premsinghsodha7/HabitGarden/main/screenshots/app-preview.jpg)
 
 ## Technical toolkit
 
