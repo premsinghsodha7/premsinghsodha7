@@ -25,6 +25,11 @@ Finance interfaces are a recurring theme in my work here, including account dash
 
 ## Applied AI engineering
 
+### [AgentPilot](https://github.com/premsinghsodha7/AgentPilot)
+
+An experimental supervised browser agent that uses a local vision model to propose actions, requests human approval at each step, and records a metadata-only audit trail. It is an early prototype; model-driven browser execution has not yet been verified.
+
+
 ### [AIEngineeringLab](https://github.com/premsinghsodha7/AIEngineeringLab)
 
 A public collection of local-first LLM tools for prompt evaluation, RAG retrieval metrics, model endpoint readiness, and prompt privacy, plus LedgerCopilot: a synthetic fintech support agent integrating Qwen through Ollama with cited policy retrieval, read-only tools, bounded execution, and evaluation scenarios.
