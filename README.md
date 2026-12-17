@@ -52,18 +52,23 @@ I lead mobile product engineering across Android, iOS, Flutter, and Kotlin Multi
 | Reactive state, appropriate local persistence, and testable application rules. | Human approval and bounded actions for experimental agent workflows. |
 | Documented delivery with focused tests and automated build workflows. | Fintech examples use fictional data and remain clearly scoped as demos. |
 
+<img src="https://raw.githubusercontent.com/premsinghsodha7/premsinghsodha7/main/assets/engineering-loop.svg" alt="Illustrative engineering loop connecting product and mobile work, applied AI and LLM systems, and quality and delivery practices" width="100%" />
+
+
 ## 🧠 Applied AI & LLM projects
 
-The projects explore local LLM integration, retrieval, evaluation, model readiness, privacy-aware workflows, and supervised agent design.
+Practical explorations in local model integration, retrieval, evaluation, privacy, and human-supervised workflows.
 
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/premsinghsodha7/AIEngineeringLab"><img src="https://raw.githubusercontent.com/premsinghsodha7/premsinghsodha7/main/assets/ai-project-card.svg" alt="AIEngineeringLab visual: synthetic policy documents flow through cited retrieval to a local Qwen model and bounded evaluation" width="100%" /></a>
       <h3><a href="https://github.com/premsinghsodha7/AIEngineeringLab">AIEngineeringLab</a></h3>
       <p>Local-first LLM tools for prompt evaluation, RAG retrieval metrics, endpoint readiness, and prompt privacy. Includes LedgerCopilot, a synthetic fintech support agent using Qwen through Ollama with cited policy retrieval and read-only tools.</p>
       <p><strong>Stack:</strong> Python · Ollama · Qwen3.5 · BM25 · evaluation</p>
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/premsinghsodha7/AgentPilot"><img src="https://raw.githubusercontent.com/premsinghsodha7/premsinghsodha7/main/assets/agentpilot-card.svg" alt="AgentPilot prototype flow: local vision model proposes an action, a human approves it, and metadata is recorded" width="100%" /></a>
       <h3><a href="https://github.com/premsinghsodha7/AgentPilot">AgentPilot</a></h3>
       <p>An experimental supervised browser agent that uses a local vision model to propose actions, asks for human approval at each step, and records a metadata-only audit trail.</p>
       <p><strong>Stage:</strong> Early prototype. Model-driven browser execution has not yet been verified.</p>
@@ -91,6 +96,8 @@ A fictional banking app demonstrating an account dashboard, transaction filters,
 
 A Jetpack Compose component library with a separate runnable demo app, showing how finance presentation components can be packaged for reuse.
 
+<p align="center"><img src="https://raw.githubusercontent.com/premsinghsodha7/ComposeKit/main/screenshots/app-preview.jpg" alt="ComposeKit reusable finance components and demo app preview" width="560" /></p>
+
 - Keeps the reusable `composekit` library separate from its consuming `demo` module.
 - Includes balance cards, amount fields, transaction rows, budget summaries, payment card previews, transfer status, and fee breakdowns.
 - Supports loading and enabled states, amount validation feedback, and selectable themes.
@@ -104,6 +111,8 @@ A Jetpack Compose component library with a separate runnable demo app, showing h
 ### [PantryPal](https://github.com/premsinghsodha7/PantryPal) · Local persistence and reactive state
 
 An offline pantry companion for expiry tracking, search, category filters, shopping lists, and meal planning.
+
+<p align="center"><img src="https://raw.githubusercontent.com/premsinghsodha7/PantryPal/main/screenshots/app-preview.jpg" alt="PantryPal offline pantry app preview" width="560" /></p>
 
 - Persists entries with Room and observes updates through Flow and ViewModel StateFlow.
 - Uses coroutines for database writes and separates expiry summaries into domain functions.
@@ -140,6 +149,8 @@ A Compose Multiplatform finance dashboard with sample account activity, demo tra
 
 A multiplatform habit companion with daily check-ins, weekly progress, streak insights, and selectable Meadow, Sky, and Dusk themes.
 
+<p align="center"><img src="https://raw.githubusercontent.com/premsinghsodha7/HabitGardenKMP/main/screenshots/app-preview.png" alt="HabitGarden KMP shared habit interface preview" width="560" /></p>
+
 - Shares Compose UI and habit behavior in `commonMain`.
 - Includes Android and desktop entry points and an iOS Compose controller.
 - Keeps the demonstration self-contained with session-based, in-memory state.
@@ -155,6 +166,8 @@ A multiplatform habit companion with daily check-ins, weekly progress, streak in
 **A calmer way to plan a trip**
 
 A Kotlin Multiplatform travel planner with a shared Compose interface for trip highlights, a five-day itinerary, budget tracking, and packing.
+
+<p align="center"><img src="https://raw.githubusercontent.com/premsinghsodha7/RoamlyKMP/main/docs/ui-preview.svg" alt="Roamly KMP travel itinerary, budget and packing interface preview" width="560" /></p>
 
 - Uses shared Compose UI across Android, the iOS framework, and desktop.
 - Includes three visual themes, selectable itinerary days, a sample expense action, and a tappable packing checklist.
@@ -172,6 +185,8 @@ A Kotlin Multiplatform travel planner with a shared Compose interface for trip h
 **A shared accessibility review workbench**
 
 A Kotlin Multiplatform Compose demo for exploring text scaling, contrast, touch target sizes, and team review checks.
+
+<p align="center"><img src="https://raw.githubusercontent.com/premsinghsodha7/A11yLensKMP/main/docs/ui-preview.svg" alt="A11y Lens KMP accessibility review and contrast preview" width="560" /></p>
 
 - Includes an interactive sample screen, live contrast ratio calculations, target-size checks, and a tappable review guide.
 - Shares the screen across Android, iOS framework, and desktop targets.
@@ -191,6 +206,8 @@ A Kotlin Multiplatform Compose demo for exploring text scaling, contrast, touch 
 
 A Kotlin Multiplatform sample that uses Google ML Kit Text Recognition on Android and shares plain OCR data plus cautious receipt-field suggestions through `commonMain`.
 
+<p align="center"><img src="https://raw.githubusercontent.com/premsinghsodha7/ReceiptLensKMP/main/docs/ui-preview.svg" alt="Receipt Lens KMP editable receipt review and OCR suggestions preview" width="560" /></p>
+
 - Keeps image and ML Kit APIs on Android; presents editable candidates beside the original image.
 - Retains multiple review drafts and saves fields only after explicit confirmation.
 - Uses a bundled Latin-script recognizer, a built-in sample receipt, and a session-only shelf.
@@ -209,6 +226,8 @@ A Kotlin Multiplatform sample that uses Google ML Kit Text Recognition on Androi
 **On-device storage and testable habit rules**
 
 A native Android habit tracker with daily check-ins, consecutive-day streaks, weekly insights, and selectable themes.
+
+<p align="center"><img src="https://raw.githubusercontent.com/premsinghsodha7/HabitGarden/main/screenshots/app-preview.jpg" alt="HabitGarden Android habit tracker preview" width="560" /></p>
 
 - Stores habit data in private app preferences across app restarts.
 - Separates local storage from habit and progress rules.
