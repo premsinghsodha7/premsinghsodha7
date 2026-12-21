@@ -11,6 +11,10 @@ Based in Dubai, UAE · Building Mobile and cross-platform apps at **Synechron**
 <table>
   <tr>
     <td width="33%" valign="top">
+      <a href="https://github.com/premsinghsodha7/agent-workbench"><img src="https://raw.githubusercontent.com/premsinghsodha7/agent-workbench/main/docs/assets/workbench-cover.png" alt="Agent Workbench: build a coordinated team of AI agents with reusable roles, skills, and an optional Python runtime" width="100%" /></a>
+      <p><a href="https://github.com/premsinghsodha7/agent-workbench"><strong>Agent Workbench</strong></a><br/>AI teams · Agent workflows · Python</p>
+    </td>
+    <td width="33%" valign="top">
       <a href="https://github.com/premsinghsodha7/AIEngineeringLab"><img src="https://raw.githubusercontent.com/premsinghsodha7/premsinghsodha7/main/assets/ai-project-card.svg" alt="AIEngineeringLab: local LLM, cited RAG retrieval, Qwen via Ollama, evaluation, privacy, and synthetic data" width="100%" /></a>
       <p><a href="https://github.com/premsinghsodha7/AIEngineeringLab"><strong>AIEngineeringLab</strong></a><br/>Local LLM · RAG · Evaluation</p>
     </td>
