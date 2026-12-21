@@ -6,36 +6,7 @@ Based in Dubai, UAE · Building Mobile and cross-platform apps at **Synechron**
 
 <img src="https://raw.githubusercontent.com/premsinghsodha7/premsinghsodha7/main/assets/mobile-ai-profile.svg" alt="Prem Singh: Lead Mobile Engineer and Applied AI/LLM Engineer, working across Android, iOS, Flutter, Kotlin Multiplatform, RAG and LLM tooling" width="100%" />
 
-## Selected projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/premsinghsodha7/agent-workbench"><img src="https://raw.githubusercontent.com/premsinghsodha7/agent-workbench/main/docs/assets/workbench-cover.png" alt="Agent Workbench — reusable roles and skills for coordinated AI workflows" width="100%" /></a>
-      <h3><a href="https://github.com/premsinghsodha7/agent-workbench">Agent Workbench</a></h3>
-      <p>Reusable roles, skills, and playbooks for coordinated AI workflows, with an optional Python studio.</p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/premsinghsodha7/AIEngineeringLab"><img src="https://raw.githubusercontent.com/premsinghsodha7/premsinghsodha7/main/assets/ai-project-card.svg" alt="AIEngineeringLab — local models, retrieval, and evaluation" width="100%" /></a>
-      <h3><a href="https://github.com/premsinghsodha7/AIEngineeringLab">AIEngineeringLab</a></h3>
-      <p>Local LLM, RAG, evaluation, and privacy-aware fintech experiments.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/premsinghsodha7/FintechFlow"><img src="https://raw.githubusercontent.com/premsinghsodha7/FintechFlow/main/screenshots/app-preview.jpg" alt="FintechFlow Android finance app interface" width="100%" /></a>
-      <h3><a href="https://github.com/premsinghsodha7/FintechFlow">FintechFlow</a></h3>
-      <p>Android finance demo · Compose UI · Validated interactions</p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/premsinghsodha7/FintechFlowKMP"><img src="https://raw.githubusercontent.com/premsinghsodha7/FintechFlowKMP/main/screenshots/app-preview.png" alt="FintechFlow KMP shared finance app interface" width="100%" /></a>
-      <h3><a href="https://github.com/premsinghsodha7/FintechFlowKMP">FintechFlow KMP</a></h3>
-      <p>Shared finance experience · Android · iOS · Compose Multiplatform</p>
-    </td>
-  </tr>
-</table>
-
-[Explore the AI and LLM projects](https://github.com/premsinghsodha7/AIEngineeringLab) · [Browse all repositories](https://github.com/premsinghsodha7?tab=repositories)
+## Selected projects\n\n<table>\n  <tr>\n    <td width="50%" valign="top">\n      <a href="https://github.com/premsinghsodha7/agent-workbench"><img src="https://raw.githubusercontent.com/premsinghsodha7/premsinghsodha7/main/assets/agent-workbench-card.svg" alt="Agent Workbench project card" width="100%" /></a>\n      <h3><a href="https://github.com/premsinghsodha7/agent-workbench">Agent Workbench</a></h3>\n      <p>Reusable roles, skills, and playbooks for coordinated AI workflows, with an optional Python studio.</p>\n    </td>\n    <td width="50%" valign="top">\n      <a href="https://github.com/premsinghsodha7/AIEngineeringLab"><img src="https://raw.githubusercontent.com/premsinghsodha7/premsinghsodha7/main/assets/ai-engineering-lab-card.svg" alt="AIEngineeringLab project card" width="100%" /></a>\n      <h3><a href="https://github.com/premsinghsodha7/AIEngineeringLab">AIEngineeringLab</a></h3>\n      <p>Local LLM, RAG, evaluation, and privacy-aware fintech experiments.</p>\n    </td>\n  </tr>\n  <tr>\n    <td width="50%" valign="top">\n      <a href="https://github.com/premsinghsodha7/FintechFlow"><img src="https://raw.githubusercontent.com/premsinghsodha7/premsinghsodha7/main/assets/fintechflow-card.svg" alt="FintechFlow project card" width="100%" /></a>\n      <h3><a href="https://github.com/premsinghsodha7/FintechFlow">FintechFlow</a></h3>\n      <p>Android finance demo · Compose UI · Validated interactions</p>\n    </td>\n    <td width="50%" valign="top">\n      <a href="https://github.com/premsinghsodha7/FintechFlowKMP"><img src="https://raw.githubusercontent.com/premsinghsodha7/premsinghsodha7/main/assets/fintechflow-kmp-card.svg" alt="FintechFlow KMP project card" width="100%" /></a>\n      <h3><a href="https://github.com/premsinghsodha7/FintechFlowKMP">FintechFlow KMP</a></h3>\n      <p>Shared finance experience · Android · iOS · Compose Multiplatform</p>\n    </td>\n  </tr>\n</table>\n\n[Explore the AI and LLM projects](https://github.com/premsinghsodha7/AIEngineeringLab) · [Browse all repositories](https://github.com/premsinghsodha7?tab=repositories)
 
 ### 📱 Mobile & multiplatform
 
