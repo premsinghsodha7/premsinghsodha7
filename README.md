@@ -10,33 +10,28 @@ Based in Dubai, UAE · Building Mobile and cross-platform apps at **Synechron**
 
 <table>
   <tr>
-    <td width="33%" valign="top">
-<table>
-  <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/premsinghsodha7/agent-workbench"><img src="https://raw.githubusercontent.com/premsinghsodha7/agent-workbench/main/docs/assets/workbench-cover.png" alt="Agent Workbench: reusable agent roles, skills, and an optional Python team runtime" width="100%" /></a>
+      <a href="https://github.com/premsinghsodha7/agent-workbench"><img src="https://raw.githubusercontent.com/premsinghsodha7/agent-workbench/main/docs/assets/workbench-cover.png" alt="Agent Workbench — reusable roles and skills for coordinated AI workflows" width="100%" /></a>
       <h3><a href="https://github.com/premsinghsodha7/agent-workbench">Agent Workbench</a></h3>
-      <p>Build coordinated AI teams from reusable roles, skills, and playbooks, with an optional Python studio runtime.</p>
+      <p>Reusable roles, skills, and playbooks for coordinated AI workflows, with an optional Python studio.</p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/premsinghsodha7/AIEngineeringLab"><img src="https://raw.githubusercontent.com/premsinghsodha7/premsinghsodha7/main/assets/ai-project-card.svg" alt="AIEngineeringLab: local LLM, cited RAG retrieval, Qwen via Ollama, evaluation, and privacy" width="100%" /></a>
+      <a href="https://github.com/premsinghsodha7/AIEngineeringLab"><img src="https://raw.githubusercontent.com/premsinghsodha7/premsinghsodha7/main/assets/ai-project-card.svg" alt="AIEngineeringLab — local models, retrieval, and evaluation" width="100%" /></a>
       <h3><a href="https://github.com/premsinghsodha7/AIEngineeringLab">AIEngineeringLab</a></h3>
-      <p>Local LLM experiments in RAG, evaluation, privacy-aware workflows, and synthetic fintech support.</p>
+      <p>Local LLM, RAG, evaluation, and privacy-aware fintech experiments.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/premsinghsodha7/FintechFlow"><img src="https://raw.githubusercontent.com/premsinghsodha7/FintechFlow/main/screenshots/app-preview.jpg" alt="FintechFlow Android banking demo preview" width="100%" /></a>
+      <a href="https://github.com/premsinghsodha7/FintechFlow"><img src="https://raw.githubusercontent.com/premsinghsodha7/FintechFlow/main/screenshots/app-preview.jpg" alt="FintechFlow Android finance app interface" width="100%" /></a>
       <h3><a href="https://github.com/premsinghsodha7/FintechFlow">FintechFlow</a></h3>
       <p>Android finance demo · Compose UI · Validated interactions</p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/premsinghsodha7/FintechFlowKMP"><img src="https://raw.githubusercontent.com/premsinghsodha7/FintechFlowKMP/main/screenshots/app-preview.png" alt="FintechFlow KMP app preview" width="100%" /></a>
+      <a href="https://github.com/premsinghsodha7/FintechFlowKMP"><img src="https://raw.githubusercontent.com/premsinghsodha7/FintechFlowKMP/main/screenshots/app-preview.png" alt="FintechFlow KMP shared finance app interface" width="100%" /></a>
       <h3><a href="https://github.com/premsinghsodha7/FintechFlowKMP">FintechFlow KMP</a></h3>
       <p>Shared finance experience · Android · iOS · Compose Multiplatform</p>
     </td>
-  </tr>
-</table>
   </tr>
 </table>
 
@@ -72,29 +67,34 @@ I lead mobile product engineering across Android, iOS, Flutter, and Kotlin Multi
 
 ## 🧠 Applied AI & LLM projects
 
-Practical explorations in local model integration, retrieval, evaluation, privacy, and human-supervised workflows.
+Practical explorations in local model integration, coordinated agents, retrieval, evaluation, and responsible product boundaries.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/premsinghsodha7/AIEngineeringLab"><img src="https://raw.githubusercontent.com/premsinghsodha7/premsinghsodha7/main/assets/ai-project-card.svg" alt="AIEngineeringLab visual: synthetic policy documents flow through cited retrieval to a local Qwen model and bounded evaluation" width="100%" /></a>
-      <h3><a href="https://github.com/premsinghsodha7/AIEngineeringLab">AIEngineeringLab</a></h3>
-      <p>Local-first LLM tools for prompt evaluation, RAG retrieval metrics, endpoint readiness, and prompt privacy. Includes LedgerCopilot, a synthetic fintech support agent using Qwen through Ollama with cited policy retrieval and read-only tools.</p>
-      <p><strong>Stack:</strong> Python · Ollama · Qwen3.5 · BM25 · evaluation</p>
+      <a href="https://github.com/premsinghsodha7/agent-workbench"><img src="https://raw.githubusercontent.com/premsinghsodha7/agent-workbench/main/docs/assets/workbench-cover.png" alt="Agent Workbench — build coordinated teams from reusable AI roles, skills, and playbooks" width="100%" /></a>
+      <h3><a href="https://github.com/premsinghsodha7/agent-workbench">Agent Workbench</a></h3>
+      <p>Turn goals into coordinated workflows using reusable agent roles, skills, templates, and examples. Includes an optional Python studio runtime; portable playbooks can be used with existing agent hosts.</p>
+      <p><strong>Stack:</strong> Python · OpenAI Agents SDK · reusable agent workflows</p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/premsinghsodha7/AgentPilot"><img src="https://raw.githubusercontent.com/premsinghsodha7/premsinghsodha7/main/assets/agentpilot-card.svg" alt="AgentPilot prototype flow: local vision model proposes an action, a human approves it, and metadata is recorded" width="100%" /></a>
+      <a href="https://github.com/premsinghsodha7/AgentPilot"><img src="https://raw.githubusercontent.com/premsinghsodha7/premsinghsodha7/main/assets/agentpilot-card.svg" alt="AgentPilot — local vision model proposes browser actions for human approval" width="100%" /></a>
       <h3><a href="https://github.com/premsinghsodha7/AgentPilot">AgentPilot</a></h3>
-      <p>An experimental supervised browser agent that uses a local vision model to propose actions, asks for human approval at each step, and records a metadata-only audit trail.</p>
-      <p><strong>Stage:</strong> Early prototype. Model-driven browser execution has not yet been verified.</p>
+      <p>Experimental supervised browser agent using a local vision model, human approval at each step, and metadata-only audit records.</p>
+      <p><strong>Stage:</strong> Early prototype; model-driven browser execution remains unverified.</p>
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
-      <a href="https://github.com/premsinghsodha7/agent-workbench"><img src="https://raw.githubusercontent.com/premsinghsodha7/agent-workbench/main/docs/assets/workbench-cover.png" alt="Agent Workbench visual guide to reusable roles, skills, and coordinated AI team workflows" width="100%" /></a>
-      <h3><a href="https://github.com/premsinghsodha7/agent-workbench">Agent Workbench</a></h3>
-      <p>A practical toolkit for turning goals into coordinated agent workflows with reusable roles, skills, templates, and examples. Includes an optional Python studio runtime; the portable playbooks also work with existing agent hosts.</p>
-      <p><strong>Stack:</strong> Python · OpenAI Agents SDK · agent design · reusable skills</p>
+    <td width="50%" valign="top">
+      <a href="https://github.com/premsinghsodha7/AIEngineeringLab"><img src="https://raw.githubusercontent.com/premsinghsodha7/premsinghsodha7/main/assets/ai-project-card.svg" alt="AIEngineeringLab — local LLM, grounded retrieval, and evaluation" width="100%" /></a>
+      <h3><a href="https://github.com/premsinghsodha7/AIEngineeringLab">AIEngineeringLab</a></h3>
+      <p>Local-first tools for RAG metrics, prompt evaluation, endpoint readiness, and privacy, including a synthetic fintech support demo.</p>
+      <p><strong>Stack:</strong> Python · Ollama · Qwen · BM25 · evaluation</p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>Focus areas</strong></p>
+      <p>Local inference · grounded answers · retrieval evaluation · human-supervised actions · privacy-aware design</p>
+      <p><a href="https://github.com/premsinghsodha7?tab=repositories">Explore all AI and mobile repositories →</a></p>
     </td>
   </tr>
 </table>
