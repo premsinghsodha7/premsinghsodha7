@@ -107,7 +107,7 @@ Practical explorations in local model integration, coordinated agents, retrieval
 
 A Kotlin Multiplatform Compose demo for exploring text scaling, contrast, touch target sizes, and team review checks.
 
-<p align="center"><img src="https://raw.githubusercontent.com/premsinghsodha7/A11yLensKMP/main/docs/ui-preview.svg" alt="A11y Lens KMP accessibility review and contrast preview" width="560" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/premsinghsodha7/A11yLensKMP/main/docs/ui-preview.svg" alt="A11y Lens KMP shared accessibility review preview" width="560" /></p>
 
 - Includes an interactive sample screen, live contrast ratio calculations, target-size checks, and a tappable review guide.
 - Shares the screen across Android, iOS framework, and desktop targets.
@@ -126,7 +126,7 @@ A Kotlin Multiplatform Compose demo for exploring text scaling, contrast, touch 
 
 A Kotlin Multiplatform sample that uses Google ML Kit Text Recognition on Android and shares plain OCR data plus cautious receipt-field suggestions through `commonMain`.
 
-<p align="center"><img src="https://raw.githubusercontent.com/premsinghsodha7/ReceiptLensKMP/main/docs/ui-preview.svg" alt="Receipt Lens KMP editable receipt review and OCR suggestions preview" width="560" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/premsinghsodha7/ReceiptLensKMP/main/docs/ui-preview.svg" alt="Receipt Lens KMP receipt review preview" width="560" /></p>
 
 - Keeps image and ML Kit APIs on Android; presents editable candidates beside the original image.
 - Retains multiple review drafts and saves fields only after explicit confirmation.
@@ -145,7 +145,7 @@ A Kotlin Multiplatform sample that uses Google ML Kit Text Recognition on Androi
 
 A native Android habit tracker with daily check-ins, consecutive-day streaks, weekly insights, and selectable themes.
 
-<p align="center"><img src="https://raw.githubusercontent.com/premsinghsodha7/HabitGarden/main/screenshots/app-preview.jpg" alt="HabitGarden Android habit tracker preview" width="560" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/premsinghsodha7/HabitGarden/main/screenshots/app-preview.jpg" alt="HabitGarden Android app preview" width="560" /></p>
 
 - Stores habit data in private app preferences across app restarts.
 - Separates local storage from habit and progress rules.
@@ -162,7 +162,7 @@ A native Android habit tracker with daily check-ins, consecutive-day streaks, we
 
 A Kotlin Multiplatform travel planner with a shared Compose interface for trip highlights, a five-day itinerary, budget tracking, and packing.
 
-<p align="center"><img src="https://raw.githubusercontent.com/premsinghsodha7/RoamlyKMP/main/docs/ui-preview.svg" alt="Roamly KMP travel itinerary, budget and packing interface preview" width="560" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/premsinghsodha7/RoamlyKMP/main/docs/ui-preview.svg" alt="Roamly KMP travel planner preview" width="560" /></p>
 
 - Uses shared Compose UI across Android, the iOS framework, and desktop.
 - Includes three visual themes, selectable itinerary days, a sample expense action, and a tappable packing checklist.
@@ -197,7 +197,7 @@ A fictional banking app demonstrating an account dashboard, transaction filters,
 
 A Jetpack Compose component library with a separate runnable demo app, showing how finance presentation components can be packaged for reuse.
 
-<p align="center"><img src="https://raw.githubusercontent.com/premsinghsodha7/ComposeKit/main/screenshots/app-preview.jpg" alt="ComposeKit reusable finance components and demo app preview" width="560" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/premsinghsodha7/ComposeKit/main/screenshots/app-preview.jpg" alt="ComposeKit reusable finance UI preview" width="560" /></p>
 
 - Keeps the reusable `composekit` library separate from its consuming `demo` module.
 - Includes balance cards, amount fields, transaction rows, budget summaries, payment card previews, transfer status, and fee breakdowns.
@@ -213,7 +213,7 @@ A Jetpack Compose component library with a separate runnable demo app, showing h
 
 An offline pantry companion for expiry tracking, search, category filters, shopping lists, and meal planning.
 
-<p align="center"><img src="https://raw.githubusercontent.com/premsinghsodha7/PantryPal/main/screenshots/app-preview.jpg" alt="PantryPal offline pantry app preview" width="560" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/premsinghsodha7/PantryPal/main/screenshots/app-preview.jpg" alt="PantryPal Android pantry app preview" width="560" /></p>
 
 - Persists entries with Room and observes updates through Flow and ViewModel StateFlow.
 - Uses coroutines for database writes and separates expiry summaries into domain functions.
@@ -250,7 +250,7 @@ A Compose Multiplatform finance dashboard with sample account activity, demo tra
 
 A multiplatform habit companion with daily check-ins, weekly progress, streak insights, and selectable Meadow, Sky, and Dusk themes.
 
-<p align="center"><img src="https://raw.githubusercontent.com/premsinghsodha7/HabitGardenKMP/main/screenshots/app-preview.png" alt="HabitGarden KMP shared habit interface preview" width="560" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/premsinghsodha7/HabitGardenKMP/main/screenshots/app-preview.png" alt="HabitGarden KMP shared habit app preview" width="560" /></p>
 
 - Shares Compose UI and habit behavior in `commonMain`.
 - Includes Android and desktop entry points and an iOS Compose controller.
