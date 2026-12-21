@@ -11,21 +11,32 @@ Based in Dubai, UAE · Building Mobile and cross-platform apps at **Synechron**
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://github.com/premsinghsodha7/agent-workbench"><img src="https://raw.githubusercontent.com/premsinghsodha7/agent-workbench/main/docs/assets/workbench-cover.png" alt="Agent Workbench: build a coordinated team of AI agents with reusable roles, skills, and an optional Python runtime" width="100%" /></a>
-      <p><a href="https://github.com/premsinghsodha7/agent-workbench"><strong>Agent Workbench</strong></a><br/>AI teams · Agent workflows · Python</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/premsinghsodha7/agent-workbench"><img src="https://raw.githubusercontent.com/premsinghsodha7/agent-workbench/main/docs/assets/workbench-cover.png" alt="Agent Workbench: reusable agent roles, skills, and an optional Python team runtime" width="100%" /></a>
+      <h3><a href="https://github.com/premsinghsodha7/agent-workbench">Agent Workbench</a></h3>
+      <p>Build coordinated AI teams from reusable roles, skills, and playbooks, with an optional Python studio runtime.</p>
     </td>
-    <td width="33%" valign="top">
-      <a href="https://github.com/premsinghsodha7/AIEngineeringLab"><img src="https://raw.githubusercontent.com/premsinghsodha7/premsinghsodha7/main/assets/ai-project-card.svg" alt="AIEngineeringLab: local LLM, cited RAG retrieval, Qwen via Ollama, evaluation, privacy, and synthetic data" width="100%" /></a>
-      <p><a href="https://github.com/premsinghsodha7/AIEngineeringLab"><strong>AIEngineeringLab</strong></a><br/>Local LLM · RAG · Evaluation</p>
+    <td width="50%" valign="top">
+      <a href="https://github.com/premsinghsodha7/AIEngineeringLab"><img src="https://raw.githubusercontent.com/premsinghsodha7/premsinghsodha7/main/assets/ai-project-card.svg" alt="AIEngineeringLab: local LLM, cited RAG retrieval, Qwen via Ollama, evaluation, and privacy" width="100%" /></a>
+      <h3><a href="https://github.com/premsinghsodha7/AIEngineeringLab">AIEngineeringLab</a></h3>
+      <p>Local LLM experiments in RAG, evaluation, privacy-aware workflows, and synthetic fintech support.</p>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/premsinghsodha7/FintechFlow"><img src="https://raw.githubusercontent.com/premsinghsodha7/FintechFlow/main/screenshots/app-preview.jpg" alt="FintechFlow Android banking demo preview" width="100%" /></a>
-      <p><a href="https://github.com/premsinghsodha7/FintechFlow"><strong>FintechFlow</strong></a><br/>Android · Compose · Fintech</p>
+      <h3><a href="https://github.com/premsinghsodha7/FintechFlow">FintechFlow</a></h3>
+      <p>Android finance demo · Compose UI · Validated interactions</p>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://github.com/premsinghsodha7/FintechFlowKMP"><img src="https://raw.githubusercontent.com/premsinghsodha7/FintechFlowKMP/main/screenshots/app-preview.png" alt="FintechFlow KMP app preview" width="100%" /></a>
-      <p><a href="https://github.com/premsinghsodha7/FintechFlowKMP"><strong>FintechFlow KMP</strong></a><br/>Android · iOS · Compose Multiplatform</p>
+      <h3><a href="https://github.com/premsinghsodha7/FintechFlowKMP">FintechFlow KMP</a></h3>
+      <p>Shared finance experience · Android · iOS · Compose Multiplatform</p>
     </td>
+  </tr>
+</table>
   </tr>
 </table>
 
@@ -76,6 +87,14 @@ Practical explorations in local model integration, retrieval, evaluation, privac
       <h3><a href="https://github.com/premsinghsodha7/AgentPilot">AgentPilot</a></h3>
       <p>An experimental supervised browser agent that uses a local vision model to propose actions, asks for human approval at each step, and records a metadata-only audit trail.</p>
       <p><strong>Stage:</strong> Early prototype. Model-driven browser execution has not yet been verified.</p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/premsinghsodha7/agent-workbench"><img src="https://raw.githubusercontent.com/premsinghsodha7/agent-workbench/main/docs/assets/workbench-cover.png" alt="Agent Workbench visual guide to reusable roles, skills, and coordinated AI team workflows" width="100%" /></a>
+      <h3><a href="https://github.com/premsinghsodha7/agent-workbench">Agent Workbench</a></h3>
+      <p>A practical toolkit for turning goals into coordinated agent workflows with reusable roles, skills, templates, and examples. Includes an optional Python studio runtime; the portable playbooks also work with existing agent hosts.</p>
+      <p><strong>Stack:</strong> Python · OpenAI Agents SDK · agent design · reusable skills</p>
     </td>
   </tr>
 </table>
