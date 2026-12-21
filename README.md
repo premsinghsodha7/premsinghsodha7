@@ -247,14 +247,14 @@ A multiplatform habit companion with daily check-ins, weekly progress, streak in
 
 | Area | Technologies and practices |
 | --- | --- |
-| Core language | Kotlin |
-| Android UI | Jetpack Compose, Material 3 |
-| Application structure | Repository contracts, ViewModels, separated domain rules |
-| Asynchronous work and state | Coroutines, Flow, StateFlow |
-| Local storage | Room, app preferences |
-| Multiplatform | Kotlin Multiplatform, Compose Multiplatform |
-| Testing | JUnit, domain-rule tests, repository behavior tests |
-| Build and workflow | Gradle, Git, GitHub Actions, Android Studio |
+| Mobile engineering | Kotlin · Android · Jetpack Compose · Material 3 · iOS · Flutter |
+| Multiplatform | Kotlin Multiplatform · Compose Multiplatform · shared UI and domain logic |
+| Architecture & state | Repository boundaries · ViewModels · Coroutines · Flow · StateFlow · modular design |
+| Local data | Room · app preferences · in-memory demo repositories |
+| Applied AI & LLMs | Python · OpenAI Agents SDK · Ollama · Qwen · local vision models · model-backed workflows |
+| Retrieval & grounding | Retrieval-augmented generation (RAG) · BM25 · cited context · read-only tools |
+| Evaluation & safeguards | Prompt and retrieval evaluation · endpoint readiness · privacy-aware workflows · human approval · bounded agent actions · metadata-only audit trails |
+| Quality & delivery | JUnit · domain and repository tests · Gradle · GitHub Actions · documented setup and scope |
 
 ## Explore and connect
 
