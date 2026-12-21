@@ -4,31 +4,31 @@
 
 Based in Dubai, UAE · Building Mobile and cross-platform apps at **Synechron**
 
-<img src="https://raw.githubusercontent.com/premsinghsodha7/premsinghsodha7/main/assets/mobile-ai-profile.svg" alt="Prem Singh: Lead Mobile Engineer and Applied AI/LLM Engineer, working across Android, iOS, Flutter, Kotlin Multiplatform, RAG and LLM tooling" width="100%" />
+<img src="https://raw.githubusercontent.com/premsinghsodha7/premsinghsodha7/main/assets/mobile-ai-profile.svg" alt="Prem Singh: Lead Mobile Engineer and Applied AI/LLM Engineer, working across Android, iOS, Flutter, Kotlin Multiplatform, RAG and LLM tooling" width="100%" height="auto" />
 
 ## Selected projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/premsinghsodha7/agent-workbench"><img src="https://raw.githubusercontent.com/premsinghsodha7/premsinghsodha7/main/assets/agent-workbench-card.svg" alt="Agent Workbench project card" width="100%" /></a>
+      <a href="https://github.com/premsinghsodha7/agent-workbench"><img src="https://raw.githubusercontent.com/premsinghsodha7/premsinghsodha7/main/assets/agent-workbench-card.svg" alt="Agent Workbench project card" width="100%" height="auto" /></a>
       <h3><a href="https://github.com/premsinghsodha7/agent-workbench">Agent Workbench</a></h3>
       <p>Reusable roles, skills, and playbooks for coordinated AI workflows, with an optional Python studio.</p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/premsinghsodha7/AIEngineeringLab"><img src="https://raw.githubusercontent.com/premsinghsodha7/premsinghsodha7/main/assets/ai-engineering-lab-card.svg" alt="AIEngineeringLab project card" width="100%" /></a>
+      <a href="https://github.com/premsinghsodha7/AIEngineeringLab"><img src="https://raw.githubusercontent.com/premsinghsodha7/premsinghsodha7/main/assets/ai-engineering-lab-card.svg" alt="AIEngineeringLab project card" width="100%" height="auto" /></a>
       <h3><a href="https://github.com/premsinghsodha7/AIEngineeringLab">AIEngineeringLab</a></h3>
       <p>Local LLM, RAG, evaluation, and privacy-aware fintech experiments.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/premsinghsodha7/FintechFlow"><img src="https://raw.githubusercontent.com/premsinghsodha7/premsinghsodha7/main/assets/fintechflow-card.svg" alt="FintechFlow project card" width="100%" /></a>
+      <a href="https://github.com/premsinghsodha7/FintechFlow"><img src="https://raw.githubusercontent.com/premsinghsodha7/premsinghsodha7/main/assets/fintechflow-card.svg" alt="FintechFlow project card" width="100%" height="auto" /></a>
       <h3><a href="https://github.com/premsinghsodha7/FintechFlow">FintechFlow</a></h3>
       <p>Android finance demo · Compose UI · Validated interactions</p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/premsinghsodha7/FintechFlowKMP"><img src="https://raw.githubusercontent.com/premsinghsodha7/premsinghsodha7/main/assets/fintechflow-kmp-card.svg" alt="FintechFlow KMP project card" width="100%" /></a>
+      <a href="https://github.com/premsinghsodha7/FintechFlowKMP"><img src="https://raw.githubusercontent.com/premsinghsodha7/premsinghsodha7/main/assets/fintechflow-kmp-card.svg" alt="FintechFlow KMP project card" width="100%" height="auto" /></a>
       <h3><a href="https://github.com/premsinghsodha7/FintechFlowKMP">FintechFlow KMP</a></h3>
       <p>Shared finance experience · Android · iOS · Compose Multiplatform</p>
     </td>
@@ -62,7 +62,7 @@ I lead mobile product engineering across Android, iOS, Flutter, and Kotlin Multi
 | Reactive state, appropriate local persistence, and testable application rules. | Human approval and bounded actions for experimental agent workflows. |
 | Documented delivery with focused tests and automated build workflows. | Fintech examples use fictional data and remain clearly scoped as demos. |
 
-<img src="https://raw.githubusercontent.com/premsinghsodha7/premsinghsodha7/main/assets/engineering-loop.svg" alt="Illustrative engineering loop connecting product and mobile work, applied AI and LLM systems, and quality and delivery practices" width="100%" />
+<img src="https://raw.githubusercontent.com/premsinghsodha7/premsinghsodha7/main/assets/engineering-loop.svg" alt="Illustrative engineering loop connecting product and mobile work, applied AI and LLM systems, and quality and delivery practices" width="100%" height="auto" />
 
 
 ## 🧠 Applied AI & LLM projects
@@ -72,13 +72,13 @@ Practical explorations in local model integration, coordinated agents, retrieval
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/premsinghsodha7/agent-workbench"><img src="https://raw.githubusercontent.com/premsinghsodha7/agent-workbench/main/docs/assets/workbench-cover.png" alt="Agent Workbench — build coordinated teams from reusable AI roles, skills, and playbooks" width="100%" /></a>
+      <a href="https://github.com/premsinghsodha7/agent-workbench"><img src="https://raw.githubusercontent.com/premsinghsodha7/premsinghsodha7/main/assets/agent-workbench-card.svg" alt="Agent Workbench — build coordinated teams from reusable AI roles, skills, and playbooks" width="100%" height="auto" /></a>
       <h3><a href="https://github.com/premsinghsodha7/agent-workbench">Agent Workbench</a></h3>
       <p>Turn goals into coordinated workflows using reusable agent roles, skills, templates, and examples. Includes an optional Python studio runtime; portable playbooks can be used with existing agent hosts.</p>
       <p><strong>Stack:</strong> Python · OpenAI Agents SDK · reusable agent workflows</p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/premsinghsodha7/AgentPilot"><img src="https://raw.githubusercontent.com/premsinghsodha7/premsinghsodha7/main/assets/agentpilot-card.svg" alt="AgentPilot — local vision model proposes browser actions for human approval" width="100%" /></a>
+      <a href="https://github.com/premsinghsodha7/AgentPilot"><img src="https://raw.githubusercontent.com/premsinghsodha7/premsinghsodha7/main/assets/agentpilot-card.svg" alt="AgentPilot — local vision model proposes browser actions for human approval" width="100%" height="auto" /></a>
       <h3><a href="https://github.com/premsinghsodha7/AgentPilot">AgentPilot</a></h3>
       <p>Experimental supervised browser agent using a local vision model, human approval at each step, and metadata-only audit records.</p>
       <p><strong>Stage:</strong> Early prototype; model-driven browser execution remains unverified.</p>
@@ -86,7 +86,7 @@ Practical explorations in local model integration, coordinated agents, retrieval
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/premsinghsodha7/AIEngineeringLab"><img src="https://raw.githubusercontent.com/premsinghsodha7/premsinghsodha7/main/assets/ai-project-card.svg" alt="AIEngineeringLab — local LLM, grounded retrieval, and evaluation" width="100%" /></a>
+      <a href="https://github.com/premsinghsodha7/AIEngineeringLab"><img src="https://raw.githubusercontent.com/premsinghsodha7/premsinghsodha7/main/assets/ai-project-card.svg" alt="AIEngineeringLab — local LLM, grounded retrieval, and evaluation" width="100%" height="auto" /></a>
       <h3><a href="https://github.com/premsinghsodha7/AIEngineeringLab">AIEngineeringLab</a></h3>
       <p>Local-first tools for RAG metrics, prompt evaluation, endpoint readiness, and privacy, including a synthetic fintech support demo.</p>
       <p><strong>Stack:</strong> Python · Ollama · Qwen · BM25 · evaluation</p>
@@ -145,7 +145,7 @@ A Kotlin Multiplatform sample that uses Google ML Kit Text Recognition on Androi
 
 A native Android habit tracker with daily check-ins, consecutive-day streaks, weekly insights, and selectable themes.
 
-<p align="center"><img src="https://raw.githubusercontent.com/premsinghsodha7/HabitGarden/main/screenshots/app-preview.jpg" alt="HabitGarden Android app preview" width="560" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/premsinghsodha7/premsinghsodha7/main/assets/habitgarden-card.svg" alt="HabitGarden Android app preview" width="560" /></p>
 
 - Stores habit data in private app preferences across app restarts.
 - Separates local storage from habit and progress rules.
@@ -154,7 +154,7 @@ A native Android habit tracker with daily check-ins, consecutive-day streaks, we
 
 **Stack:** Kotlin · Jetpack Compose · ViewModel · Local Preferences · JUnit
 
-[Project details](https://github.com/premsinghsodha7/HabitGarden#readme) · [App preview](https://raw.githubusercontent.com/premsinghsodha7/HabitGarden/main/screenshots/app-preview.jpg)
+[Project details](https://github.com/premsinghsodha7/HabitGarden#readme) · [App preview](https://raw.githubusercontent.com/premsinghsodha7/premsinghsodha7/main/assets/habitgarden-card.svg)
 
 ### [Roamly KMP](https://github.com/premsinghsodha7/RoamlyKMP)
 
@@ -191,7 +191,7 @@ A fictional banking app demonstrating an account dashboard, transaction filters,
 
 **Stack:** Kotlin · Jetpack Compose · Material 3 · ViewModel · StateFlow · JUnit  
 **Demo boundary:** Fictional in-memory data only; no backend, authentication, bank connection, or payment processing.  
-[Architecture & setup](https://github.com/premsinghsodha7/FintechFlow#readme) · [App preview](https://raw.githubusercontent.com/premsinghsodha7/FintechFlow/main/screenshots/app-preview.jpg)
+[Architecture & setup](https://github.com/premsinghsodha7/FintechFlow#readme) · [App preview](https://raw.githubusercontent.com/premsinghsodha7/premsinghsodha7/main/assets/fintechflow-card.svg)
 
 ### [ComposeKit](https://github.com/premsinghsodha7/ComposeKit) · Reusable finance UI
 
@@ -213,7 +213,7 @@ A Jetpack Compose component library with a separate runnable demo app, showing h
 
 An offline pantry companion for expiry tracking, search, category filters, shopping lists, and meal planning.
 
-<p align="center"><img src="https://raw.githubusercontent.com/premsinghsodha7/PantryPal/main/screenshots/app-preview.jpg" alt="PantryPal Android pantry app preview" width="560" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/premsinghsodha7/premsinghsodha7/main/assets/pantrypal-card.svg" alt="PantryPal Android pantry app preview" width="560" /></p>
 
 - Persists entries with Room and observes updates through Flow and ViewModel StateFlow.
 - Uses coroutines for database writes and separates expiry summaries into domain functions.
@@ -221,7 +221,7 @@ An offline pantry companion for expiry tracking, search, category filters, shopp
 
 **Stack:** Kotlin · Jetpack Compose · Room · Coroutines · Flow · StateFlow · ViewModel  
 **Data boundary:** Entries stay on-device; there is no account or cloud service.  
-[Implementation & setup](https://github.com/premsinghsodha7/PantryPal#readme) · [App preview](https://raw.githubusercontent.com/premsinghsodha7/PantryPal/main/screenshots/app-preview.jpg)
+[Implementation & setup](https://github.com/premsinghsodha7/PantryPal#readme) · [App preview](https://raw.githubusercontent.com/premsinghsodha7/premsinghsodha7/main/assets/pantrypal-card.svg)
 
 ---
 
