@@ -197,7 +197,7 @@ A fictional banking app demonstrating an account dashboard, transaction filters,
 
 A Jetpack Compose component library with a separate runnable demo app, showing how finance presentation components can be packaged for reuse.
 
-<p align="center"><img src="https://raw.githubusercontent.com/premsinghsodha7/ComposeKit/main/screenshots/app-preview.jpg" alt="ComposeKit reusable finance UI preview" width="560" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/premsinghsodha7/premsinghsodha7/main/assets/composekit-card.svg" alt="ComposeKit reusable finance UI preview" width="560" /></p>
 
 - Keeps the reusable `composekit` library separate from its consuming `demo` module.
 - Includes balance cards, amount fields, transaction rows, budget summaries, payment card previews, transfer status, and fee breakdowns.
@@ -207,7 +207,7 @@ A Jetpack Compose component library with a separate runnable demo app, showing h
 
 **Stack:** Kotlin · Jetpack Compose · Material 3 · Android Library · Gradle · JUnit  
 **Demo boundary:** Fictional sample values; components do not process payments or connect to a backend.  
-[Component catalog & integration](https://github.com/premsinghsodha7/ComposeKit#readme) · [App preview](https://raw.githubusercontent.com/premsinghsodha7/ComposeKit/main/screenshots/app-preview.jpg)
+[Component catalog & integration](https://github.com/premsinghsodha7/ComposeKit#readme) · [App preview](https://raw.githubusercontent.com/premsinghsodha7/premsinghsodha7/main/assets/composekit-card.svg)
 
 ### [PantryPal](https://github.com/premsinghsodha7/PantryPal) · Local persistence and reactive state
 
@@ -250,7 +250,7 @@ A Compose Multiplatform finance dashboard with sample account activity, demo tra
 
 A multiplatform habit companion with daily check-ins, weekly progress, streak insights, and selectable Meadow, Sky, and Dusk themes.
 
-<p align="center"><img src="https://raw.githubusercontent.com/premsinghsodha7/HabitGardenKMP/main/screenshots/app-preview.png" alt="HabitGarden KMP shared habit app preview" width="560" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/premsinghsodha7/premsinghsodha7/main/assets/habitgarden-kmp-card.svg" alt="HabitGarden KMP shared habit app preview" width="560" /></p>
 
 - Shares Compose UI and habit behavior in `commonMain`.
 - Includes Android and desktop entry points and an iOS Compose controller.
@@ -260,7 +260,7 @@ A multiplatform habit companion with daily check-ins, weekly progress, streak in
 
 **Scope:** Habit progress lasts for the current app session. Building and launching an iOS application requires Xcode.
 
-[Project details](https://github.com/premsinghsodha7/HabitGardenKMP#readme) · [Android preview](https://raw.githubusercontent.com/premsinghsodha7/HabitGardenKMP/main/screenshots/app-preview.png)
+[Project details](https://github.com/premsinghsodha7/HabitGardenKMP#readme) · [Android preview](https://raw.githubusercontent.com/premsinghsodha7/premsinghsodha7/main/assets/habitgarden-kmp-card.svg)
 
 ## Technical toolkit
 
